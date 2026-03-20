@@ -1,0 +1,3 @@
+tickers = ['BX', 'IGV', 'SPY', 'WMT', 'PYPL', 'AMD', 'AXP', 'FRSH', 'GLW', 'XLU', 'DKNG', 'QQQ', 'DOW', 'XYZ', 'AMZN', 'SCHW', 'XOM', 'UNH', 'FLG', 'SOXL', 'TFC', 'IVZ', 'HL', 'IWM', 'CPNG', 'FITB', 'O', 'RUN', 'CIFR', 'PSKY', 'APLD', 'ASTS', 'XLK', 'CFG', 'WFC', 'MSFT', 'USB', 'NCLH', 'NOW', 'AVGO', 'SO', 'BYND', 'TQQQ', 'BAC', 'AG', 'COMP', 'IAG', 'VG', 'CRM', 'NEE', 'XLF', 'KO', 'TTD', 'GOOGL', 'WBD', 'XLE', 'AAPL', 'TSLA', 'FIGS', 'RSP', 'IREN', 'CMCSA', 'TSLL', 'KRE', 'XLI', 'NFLX', 'JAAA', 'INTC', 'RKT', 'SLV', 'HPE', 'SQQQ', 'FCX', 'VZ', 'HPQ', 'SLB', 'T', 'ORCL', 'NVDA', 'INTU']
+
+print(len(tickers))
